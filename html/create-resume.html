@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Resume</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/create-resume.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="https://www.thegreatapps.com/application/upload/Apps/2019/07/resume-maker-app-147.png" alt="Logo" class="navbar-logo">
+                Resume Builder
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="dashboard.html">Dashboard</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" id="accountLink">My Account</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">Login</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html"><i class="fa-solid fa-user"></i></a>
+                    </li>
+                </ul>
+            </div>
+            <button id="themeToggle" class="btn btn-outline-light ms-3">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+        <h1 class="text-center mb-4" data-aos="fade-down">Create Your Resume</h1>
+
+        <!-- Progress Bar -->
+        <div class="progress mb-4" data-aos="fade-up">
+            <div class="progress-bar" id="progressBar" role="progressbar" style="width: 10%" aria-valuenow="10" aria-valuemin="0" aria-valuemax="100">Step 1 of 10</div>
+        </div>
+
+        <!-- Step Navigation -->
+        <ul class="nav nav-pills nav-justified mb-4" id="stepTabs" role="tablist" data-aos="fade-up">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="profile-tab" data-bs-toggle="pill" data-bs-target="#profile" type="button" role="tab">Profile</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="education-tab" data-bs-toggle="pill" data-bs-target="#education" type="button" role="tab">Education</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="experience-tab" data-bs-toggle="pill" data-bs-target="#experience" type="button" role="tab">Experience</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="internships-tab" data-bs-toggle="pill" data-bs-target="#internships" type="button" role="tab">Internships</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="projects-tab" data-bs-toggle="pill" data-bs-target="#projects" type="button" role="tab">Projects</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="skills-tab" data-bs-toggle="pill" data-bs-target="#skills" type="button" role="tab">Skills</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="activities-tab" data-bs-toggle="pill" data-bs-target="#activities" type="button" role="tab">Activities</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="hobbies-tab" data-bs-toggle="pill" data-bs-target="#hobbies" type="button" role="tab">Hobbies</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="summary-tab" data-bs-toggle="pill" data-bs-target="#summary" type="button" role="tab">Summary</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="finalize-tab" data-bs-toggle="pill" data-bs-target="#finalize" type="button" role="tab">Finalize</button>
+            </li>
+        </ul>
+
+        <!-- Step Content -->
+        <div class="tab-content" id="stepContent" data-aos="fade-in">
+            <!-- Profile Step -->
+            <div class="tab-pane fade show active" id="profile" role="tabpanel">
+                <h3>Profile Information</h3>
+                <form id="profileForm">
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="fullName" class="form-label">Full Name</label>
+                            <input type="text" class="form-control" id="fullName" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="phone" class="form-label">Phone</label>
+                            <input type="tel" class="form-control" id="phone" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="address" class="form-label">Address</label>
+                            <input type="text" class="form-control" id="address" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="photo" class="form-label">Upload Photo</label>
+                            <input type="file" class="form-control" id="photo" accept="image/*">
+                            <img id="photoPreview" src="" alt="Photo Preview" style="width: 100px; height: 100px; margin-top: 10px; display: none; border-radius: 50%;">
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="linkedin" class="form-label">LinkedIn</label>
+                            <input type="url" class="form-control" id="linkedin">
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Education Step -->
+            <div class="tab-pane fade" id="education" role="tabpanel">
+                <h3>Education</h3>
+                <form id="educationForm">
+                    <div id="educationFields">
+                        <div class="education-entry mb-3">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Degree</label>
+                                    <input type="text" class="form-control" name="degree" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Institution</label>
+                                    <input type="text" class="form-control" name="institution" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Year</label>
+                                    <input type="text" class="form-control" name="year" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Grade</label>
+                                    <input type="text" class="form-control" name="grade">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="button" class="btn btn-secondary" id="addEducation">Add Another Education</button>
+                </form>
+            </div>
+
+            <!-- Experience Step -->
+            <div class="tab-pane fade" id="experience" role="tabpanel">
+                <h3>Work Experience</h3>
+                <form id="experienceForm">
+                    <div id="experienceFields">
+                        <div class="experience-entry mb-3">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Job Title</label>
+                                    <input type="text" class="form-control" name="jobTitle" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Company</label>
+                                    <input type="text" class="form-control" name="company" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Duration</label>
+                                    <input type="text" class="form-control" name="duration" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Description</label>
+                                    <textarea class="form-control" name="description" rows="3"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="button" class="btn btn-secondary" id="addExperience">Add Another Experience</button>
+                </form>
+            </div>
+
+            <!-- Internships Step -->
+            <div class="tab-pane fade" id="internships" role="tabpanel">
+                <h3>Internships</h3>
+                <form id="internshipsForm">
+                    <div id="internshipsFields">
+                        <div class="internship-entry mb-3">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Position</label>
+                                    <input type="text" class="form-control" name="position" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Company</label>
+                                    <input type="text" class="form-control" name="company" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Duration</label>
+                                    <input type="text" class="form-control" name="duration" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Description</label>
+                                    <textarea class="form-control" name="description" rows="3"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="button" class="btn btn-secondary" id="addInternship">Add Another Internship</button>
+                </form>
+            </div>
+
+            <!-- Projects Step -->
+            <div class="tab-pane fade" id="projects" role="tabpanel">
+                <h3>Projects</h3>
+                <form id="projectsForm">
+                    <div id="projectsFields">
+                        <div class="project-entry mb-3">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Project Name</label>
+                                    <input type="text" class="form-control" name="name" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Technologies</label>
+                                    <input type="text" class="form-control" name="technologies" placeholder="e.g., React, Node.js">
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Duration</label>
+                                    <input type="text" class="form-control" name="duration">
+                                </div>
+                                <div class="col-md-12 mb-3">
+                                    <label class="form-label">Description</label>
+                                    <textarea class="form-control" name="description" rows="3" required></textarea>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="button" class="btn btn-secondary" id="addProject">Add Another Project</button>
+                </form>
+            </div>
+
+            <!-- Skills Step -->
+            <div class="tab-pane fade" id="skills" role="tabpanel">
+                <h3>Skills</h3>
+                <form id="skillsForm">
+                    <div class="mb-3">
+                        <label for="skillsInput" class="form-label">Skills (comma separated)</label>
+                        <input type="text" class="form-control" id="skillsInput" placeholder="e.g., JavaScript, HTML, CSS" required>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Activities Step -->
+            <div class="tab-pane fade" id="activities" role="tabpanel">
+                <h3>Activities</h3>
+                <form id="activitiesForm">
+                    <div id="activitiesFields">
+                        <div class="activity-entry mb-3">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Activity Name</label>
+                                    <input type="text" class="form-control" name="name" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Organization</label>
+                                    <input type="text" class="form-control" name="organization" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Role</label>
+                                    <input type="text" class="form-control" name="role">
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Duration</label>
+                                    <input type="text" class="form-control" name="duration">
+                                </div>
+                                <div class="col-md-12 mb-3">
+                                    <label class="form-label">Description</label>
+                                    <textarea class="form-control" name="description" rows="3"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="button" class="btn btn-secondary" id="addActivity">Add Another Activity</button>
+                </form>
+            </div>
+
+            <!-- Hobbies Step -->
+            <div class="tab-pane fade" id="hobbies" role="tabpanel">
+                <h3>Hobbies</h3>
+                <form id="hobbiesForm">
+                    <div class="mb-3">
+                        <label for="hobbiesInput" class="form-label">Hobbies (comma separated)</label>
+                        <input type="text" class="form-control" id="hobbiesInput" placeholder="e.g., Reading, Traveling, Cooking" required>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Summary Step -->
+            <div class="tab-pane fade" id="summary" role="tabpanel">
+                <h3>Professional Summary</h3>
+                <form id="summaryForm">
+                    <div class="mb-3">
+                        <label for="summaryText" class="form-label">Summary</label>
+                        <textarea class="form-control" id="summaryText" rows="5" placeholder="Write a brief professional summary..." required></textarea>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Finalize Step -->
+            <div class="tab-pane fade" id="finalize" role="tabpanel">
+                <h3>Finalize Your Resume</h3>
+                <div class="alert alert-success">
+                    <p>Review your information and proceed to select a template.</p>
+                </div>
+                <button type="button" class="btn btn-primary" id="proceedToTemplates">Proceed to Templates</button>
+            </div>
+        </div>
+
+        <!-- Navigation Buttons -->
+        <div class="d-flex justify-content-between mt-4">
+            <button type="button" class="btn btn-secondary" id="prevBtn" disabled>Previous</button>
+            <button type="button" class="btn btn-primary" id="nextBtn">Next</button>
+        </div>
+
+        <!-- Template Selection (Hidden initially) -->
+        <div id="templateSection" style="display: none;" data-aos="zoom-in">
+            <h2 class="text-center mt-5">Choose Your Template</h2>
+            <div class="row mb-3">
+                <div class="col-md-3">
+                    <label for="styleFilter" class="form-label">Style</label>
+                    <select class="form-select" id="styleFilter">
+                        <option value="">All</option>
+                        <option value="classic">Classic</option>
+                        <option value="modern">Modern</option>
+                        <option value="creative">Creative</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label for="columnFilter" class="form-label">Columns</label>
+                    <select class="form-select" id="columnFilter">
+                        <option value="">All</option>
+                        <option value="single">Single Column</option>
+                        <option value="two">Two Columns</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label for="photoFilter" class="form-label">Photo</label>
+                    <select class="form-select" id="photoFilter">
+                        <option value="">All</option>
+                        <option value="with">With Photo</option>
+                        <option value="without">Without Photo</option>
+                    </select>
+                </div>
+            </div>
+            <div class="row" id="templateGrid">
+                <!-- Templates will be populated by JS -->
+            </div>
+            <div class="text-center mt-4">
+                <button type="button" class="btn btn-primary" id="generateResumeBtn">Generate & Download Resume</button>
+            </div>
+        </div>
+
+        <!-- Resume Preview and Download (Hidden initially) -->
+        <div id="resumePreview" style="display: none;" data-aos="fade-in">
+            <h2 class="text-center mt-5">Resume Preview</h2>
+            <div id="resumeContent" class="border p-4 mb-4"></div>
+            <div class="text-center">
+                <button type="button" class="btn btn-success" id="downloadBtn">Download Resume</button>
+                <button type="button" class="btn btn-secondary" id="backToDashboard">Back to Dashboard</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+    <script src="../js/app.js"></script>
+    <script src="../js/dashboard.js"></script>
+    <script src="../js/create-resume.js"></script>
+</body>
+</html>

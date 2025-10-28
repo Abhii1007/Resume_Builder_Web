@@ -1,0 +1,161 @@
+/* Global Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: bold;
+}
+
+.btn {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transform: translateY(-2px);
+}
+
+.card {
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Navbar Logo */
+.navbar-logo {
+    height: 40px;
+}
+
+/* Dark Mode Styles */
+.dark-mode {
+    background: #121212;
+    color: #e0e0e0;
+}
+
+.dark-mode .navbar {
+    background: linear-gradient(135deg, #1e3a8a 0%, #2d3748 100%) !important;
+}
+
+.dark-mode .navbar-brand,
+.dark-mode .nav-link {
+    color: #fff !important;
+}
+
+.dark-mode .card {
+    background: #1a1a1a;
+    color: #e0e0e0;
+    border-color: #333;
+}
+
+.dark-mode .card-title,
+.dark-mode .card-text {
+    color: #e0e0e0;
+}
+
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode h4,
+.dark-mode h5,
+.dark-mode h6 {
+    color: #fff;
+}
+
+.dark-mode p,
+.dark-mode li {
+    color: #e0e0e0;
+}
+
+.dark-mode .lead {
+    color: #ccc !important;
+}
+
+.dark-mode footer {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2c2c2c 100%);
+    color: #e0e0e0;
+}
+
+.dark-mode .btn-outline-light {
+    border-color: #fff;
+    color: #fff;
+}
+
+.dark-mode .btn-outline-light:hover {
+    background: #fff;
+    color: #000;
+}
+
+.dark-mode .modal-content {
+    background: #1a1a1a;
+    color: #e0e0e0;
+    border-color: #333;
+}
+
+.dark-mode .modal-header {
+    border-bottom-color: #333;
+}
+
+.dark-mode .modal-footer {
+    border-top-color: #333;
+}
+
+.dark-mode .resume-example h3,
+.dark-mode .resume-example h4,
+.dark-mode .resume-example h5 {
+    color: #fff;
+}
+
+.dark-mode .resume-example p {
+    color: #e0e0e0;
+}
+
+.dark-mode .resume-example ul li {
+    color: #e0e0e0;
+}
+
+.dark-mode .form-select {
+    background: #1a1a1a;
+    color: #e0e0e0;
+    border-color: #333;
+}
+
+.dark-mode .form-select option {
+    background: #1a1a1a;
+    color: #e0e0e0;
+}
+
+.dark-mode .alert {
+    background: #1a1a1a;
+    color: #e0e0e0;
+    border-color: #333;
+}
+
+.dark-mode .alert-info {
+    background: #1a1a1a;
+    color: #e0e0e0;
+    border-color: #333;
+}
+
+/* Navbar Dropdown Hover */
+.dropdown:hover .dropdown-menu {
+    display: block;
+    margin-top: 0;
+}
+
+.dropdown-menu {
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.dropdown:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+}

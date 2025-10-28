@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Builder - Resume Examples</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="dashboard.html">
+                <img src="https://www.thegreatapps.com/application/upload/Apps/2019/07/resume-maker-app-147.png" alt="Logo" class="navbar-logo">
+                Resume Builder
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="dashboard.html"><i class="fa-solid fa-home"></i> Dashboard</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="create-resume.html"><i class="fa-solid fa-plus-circle"></i> Create Resume</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" id="accountLink">My Account</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">Login</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html"><i class="fa-solid fa-user"></i></a>
+                    </li>
+                </ul>
+            </div>
+            <button id="themeToggle" class="btn btn-outline-light ms-3">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+        <div class="row">
+            <div class="col-12 text-center">
+                <h1>Resume Examples</h1>
+                <p class="lead">Explore professional resume examples across various industries and job roles to guide your resume creation.</p>
+            </div>
+        </div>
+
+        <!-- Resume Category Dropdown -->
+        <div class="mb-4">
+            <select class="form-select" id="resumeCategoryFilter" style="max-width: 300px;">
+                <option value="all">All Categories</option>
+                <option value="education">Education</option>
+                <option value="technology">Technology</option>
+                <option value="healthcare">Healthcare</option>
+                <option value="hospitality">Hospitality</option>
+                <option value="sales">Sales</option>
+                <option value="finance">Finance</option>
+                <option value="marketing">Marketing</option>
+                <option value="other">Other</option>
+            </select>
+        </div>
+
+        <div class="row mt-4" id="resumeCardsContainer">
+            <div class="col-md-6 col-lg-4 mb-4" data-category="education">
+                <div class="card blog-card h-100">
+                    <img src="https://www.resumebuilder.com/wp-content/uploads/2023/07/Teacher-Mid-Level-768x1087.jpg" class="card-img-top" alt="Teacher Resume">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Teacher Resume Example</h5>
+                        <p class="card-text">Learn from a certified elementary school teacher's resume, showcasing classroom management skills and educational achievements.</p>
+                        <div class="mt-auto">
+                            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#teacherModal">View Example</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 mb-4" data-category="technology">
+                <div class="card blog-card h-100">
+                    <img src="https://www.resumebuilder.com/wp-content/uploads/2023/01/Mid-Career-Resume-Example-Banner-Image-1-768x1087.png" class="card-img-top" alt="Software Engineer Resume">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Software Engineer Resume Example</h5>
+                        <p class="card-text">See how a full-stack software engineer structures their resume with technical skills, projects, and achievements.</p>
+                        <div class="mt-auto">
+                            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#softwareEngineerModal">View Example</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 mb-4" data-category="healthcare">
+                <div class="card blog-card h-100">
+                    <img src="https://www.resumebuilder.com/wp-content/uploads/2022/12/Nurse-Mid-Level-768x1087.jpg" class="card-img-top" alt="Nursing Resume">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Nursing Resume Example</h5>
+                        <p class="card-text">Explore a critical care nurse's resume highlighting patient care experience and medical certifications.</p>
+                        <div class="mt-auto">
+                            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#nursingModal">View Example</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 mb-4" data-category="hospitality">
+                <div class="card blog-card h-100">
+                    <img src="https://www.resumebuilder.com/wp-content/uploads/2024/06/Server-Resume-Examples-Mid-Career-768x1086.png" class="card-img-top" alt="Server Resume">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Server Resume Example</h5>
+                        <p class="card-text">Check out a professional server's resume demonstrating customer service skills and hospitality expertise.</p>
+                        <div class="mt-auto">
+                            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#serverModal">View Example</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 mb-4" data-category="sales">
+                <div class="card blog-card h-100">
+                    <img src="https://www.resumebuilder.com/wp-content/uploads/2020/03/Sales-Mid-Level-768x1087.jpg" class="card-img-top" alt="Sales Resume">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Sales Resume Example</h5>
+                        <p class="card-text">Review a senior sales representative's resume focusing on revenue growth and client relationship management.</p>
+                        <div class="mt-auto">
+                            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#salesModal">View Example</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 mb-4" data-category="technology">
+                <div class="card blog-card h-100">
+                    <img src="https://www.resumebuilder.com/wp-content/uploads/2022/12/Data-Analyst-Mid-Level-768x1087.jpg" class="card-img-top" alt="Data Analyst Resume">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Data Analyst Resume Example</h5>
+                        <p class="card-text">Examine a data analyst's resume with skills in data visualization, SQL, and business intelligence tools.</p>
+                        <div class="mt-auto">
+                            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#dataAnalystModal">View Example</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 mb-4" data-category="other">
+                <div class="card blog-card h-100">
+                    <img src="https://www.resumebuilder.com/wp-content/uploads/2023/02/Project-Manager-Mid-Level-768x1087.jpg" class="card-img-top" alt="Project Manager Resume">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Project Manager Resume Example</h5>
+                        <p class="card-text">See a senior project manager's resume emphasizing leadership, Agile methodologies, and project delivery.</p>
+                        <div class="mt-auto">
+                            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#projectManagerModal">View Example</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 mb-4" data-category="marketing">
+                <div class="card blog-card h-100">
+                    <img src="https://www.resumebuilder.com/wp-content/uploads/2020/10/Marketing-Mid-Level-768x1086.jpg" class="card-img-top" alt="Marketing Resume">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Marketing Resume Example</h5>
+                        <p class="card-text">Discover a digital marketing manager's resume showcasing SEO, social media, and campaign optimization skills.</p>
+                        <div class="mt-auto">
+                            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#marketingModal">View Example</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 mb-4" data-category="finance">
+                <div class="card blog-card h-100">
+                    <img src="https://www.resumebuilder.com/wp-content/uploads/2022/12/Accountant-Mid-Level-768x1087.jpg" class="card-img-top" alt="Accountant Resume">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Accountant Resume Example</h5>
+                        <p class="card-text">Review a senior accountant's resume with CPA certification and expertise in financial reporting.</p>
+                        <div class="mt-auto">
+                            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#accountantModal">View Example</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 mb-4" data-category="other">
+                <div class="card blog-card h-100">
+                    <img src="https://www.resumebuilder.com/wp-content/uploads/2022/12/Customer-Service-Representative-Mid-Level-768x1087.jpg" class="card-img-top" alt="Customer Service Resume">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Customer Service Resume Example</h5>
+                        <p class="card-text">Explore a customer service representative's resume highlighting problem-solving and communication skills.</p>
+                        <div class="mt-auto">
+                            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#customerServiceModal">View Example</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white mt-5 py-4">
+        <div class="container text-center">
+            <p> Copyright &copy; 2025 Resume Builder. All rights reserved. Made By Abhi Salunkhe </p>
+        </div>
+    </footer>
+
+    <!-- Resume Examples Modals -->
+    <!-- Teacher Resume Modal -->
+    <div class="modal fade" id="teacherModal" tabindex="-1" aria-labelledby="teacherModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="teacherModalLabel">Teacher Resume Example</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="resume-template">
+                        <div class="resume-header">
+                            <div class="row">
+                                <div class="col-12">
+                                    <h1 class="resume-name">Sarah Johnson</h1>
+                                    <h2 class="resume-title">Certified Elementary School Teacher</h2>
+                                    <div class="resume-contact">
+                                        <i class="fas fa-envelope"></i> sarah.johnson@email.com |
+                                        <i class="fas fa-phone"></i> (555) 123-4567 |
+                                        <i class="fas fa-map-marker-alt"></i> Boston, MA
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <hr>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-user"></i> Professional Summary</h3>
+                            <p>Dedicated and passionate elementary school teacher with 8+ years of experience fostering student growth in diverse classroom environments. Skilled in differentiated instruction, classroom management, and integrating technology into curriculum.</p>
+                        </div>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-briefcase"></i> Teaching Experience</h3>
+                            <div class="experience-item">
+                                <h4>Elementary School Teacher</h4>
+                                <p class="company-location">Boston Public Schools, Boston, MA | 2018 - Present</p>
+                                <ul>
+                                    <li>Develop and implement engaging lesson plans for grades 3-5, resulting in 15% improvement in student test scores</li>
+                                    <li>Manage classroom of 25+ students, maintaining 95% attendance rate</li>
+                                    <li>Collaborate with parents and colleagues to support student learning and development</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-graduation-cap"></i> Education</h3>
+                            <p>Master of Education in Elementary Education<br>Boston University, Boston, MA | 2018</p>
+                            <p>Bachelor of Arts in Education<br>University of Massachusetts, Amherst, MA | 2016</p>
+                        </div>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-certificate"></i> Certifications</h3>
+                            <ul>
+                                <li>Massachusetts Teaching License (Grades 1-6)</li>
+                                <li>Google Certified Educator Level 1</li>
+                            </ul>
+                        </div>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-tools"></i> Skills</h3>
+                            <p>Classroom Management, Lesson Planning, Differentiated Instruction, Educational Technology, Parent Communication</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary" onclick="window.location.href='create-resume.html'">Create Similar Resume</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Customer Service Resume Modal -->
+    <div class="modal fade" id="customerServiceModal" tabindex="-1" aria-labelledby="customerServiceModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="customerServiceModalLabel">Customer Service Resume Example</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="resume-template">
+                        <div class="resume-header">
+                            <div class="row">
+                                <div class="col-12">
+                                    <h1 class="resume-name">Michael Chen</h1>
+                                    <h2 class="resume-title">Customer Service Representative</h2>
+                                    <div class="resume-contact">
+                                        <i class="fas fa-envelope"></i> michael.chen@email.com |
+                                        <i class="fas fa-phone"></i> (555) 987-6543 |
+                                        <i class="fas fa-map-marker-alt"></i> New York, NY
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <hr>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-user"></i> Professional Summary</h3>
+                            <p>Results-driven customer service professional with 5+ years of experience in fast-paced retail and call center environments. Excel at resolving complex customer issues while maintaining high satisfaction ratings and building long-term customer relationships.</p>
+                        </div>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-briefcase"></i> Professional Experience</h3>
+                            <div class="experience-item">
+                                <h4>Senior Customer Service Representative</h4>
+                                <p class="company-location">TechCorp Solutions, New York, NY | 2020 - Present</p>
+                                <ul>
+                                    <li>Handle 50+ customer inquiries daily via phone, email, and chat, achieving 98% customer satisfaction rating</li>
+                                    <li>Process returns, exchanges, and warranty claims with 100% accuracy</li>
+                                    <li>Train new team members on customer service protocols and product knowledge</li>
+                                </ul>
+                            </div>
+                            <div class="experience-item">
+                                <h4>Customer Service Associate</h4>
+                                <p class="company-location">RetailPlus Store, New York, NY | 2018 - 2020</p>
+                                <ul>
+                                    <li>Provided exceptional customer service in high-traffic retail environment</li>
+                                    <li>Managed cash transactions and inventory with zero discrepancies</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-graduation-cap"></i> Education</h3>
+                            <p>Bachelor of Business Administration<br>New York University, New York, NY | 2018</p>
+                        </div>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-tools"></i> Skills</h3>
+                            <p>Customer Relationship Management, Conflict Resolution, Communication, Problem Solving, CRM Software, Microsoft Office</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary" onclick="window.location.href='create-resume.html'">Create Similar Resume</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Nursing Resume Modal -->
+    <div class="modal fade" id="nursingModal" tabindex="-1" aria-labelledby="nursingModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="nursingModalLabel">Nursing Resume Example</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="resume-template">
+                        <div class="resume-header">
+                            <div class="row">
+                                <div class="col-12">
+                                    <h1 class="resume-name">Emily Rodriguez, RN</h1>
+                                    <h2 class="resume-title">Registered Nurse - Critical Care</h2>
+                                    <div class="resume-contact">
+                                        <i class="fas fa-envelope"></i> emily.rodriguez@email.com |
+                                        <i class="fas fa-phone"></i> (555) 456-7890 |
+                                        <i class="fas fa-map-marker-alt"></i> Miami, FL
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <hr>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-user"></i> Professional Summary</h3>
+                            <p>Compassionate and skilled registered nurse with 6+ years of experience in critical care and emergency nursing. Dedicated to providing exceptional patient care while maintaining the highest standards of clinical excellence and patient safety.</p>
+                        </div>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-briefcase"></i> Nursing Experience</h3>
+                            <div class="experience-item">
+                                <h4>Critical Care Nurse</h4>
+                                <p class="company-location">Miami General Hospital, Miami, FL | 2021 - Present</p>
+                                <ul>
+                                    <li>Provide comprehensive care for critically ill patients in 12-bed ICU unit</li>
+                                    <li>Monitor and interpret vital signs, administer medications, and manage ventilators</li>
+                                    <li>Collaborate with multidisciplinary teams to develop and implement patient care plans</li>
+                                </ul>
+                            </div>
+                            <div class="experience-item">
+                                <h4>Emergency Room Nurse</h4>
+                                <p class="company-location">City Medical Center, Miami, FL | 2019 - 2021</p>
+                                <ul>
+                                    <li>Treated patients in fast-paced ER environment, handling 30+ patients per shift</li>
+                                    <li>Performed triage assessments and prioritized care based on patient acuity</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-graduation-cap"></i> Education & Certifications</h3>
+                            <p>Bachelor of Science in Nursing<br>University of Miami, Miami, FL | 2019</p>
+                            <ul>
+                                <li>Registered Nurse License (Florida)</li>
+                                <li>ACLS Certification</li>
+                                <li>BLS Certification</li>
+                                <li>Critical Care Registered Nurse (CCRN)</li>
+                            </ul>
+                        </div>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-tools"></i> Skills</h3>
+                            <p>Critical Care Nursing, Emergency Response, Patient Assessment, IV Therapy, Electronic Health Records, Team Collaboration</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary" onclick="window.location.href='create-resume.html'">Create Similar Resume</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Software Engineer Resume Modal -->
+    <div class="modal fade" id="softwareEngineerModal" tabindex="-1" aria-labelledby="softwareEngineerModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="softwareEngineerModalLabel">Software Engineer Resume Example</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="resume-template">
+                        <div class="resume-header">
+                            <div class="row">
+                                <div class="col-12">
+                                    <h1 class="resume-name">David Kim</h1>
+                                    <h2 class="resume-title">Full-Stack Software Engineer</h2>
+                                    <div class="resume-contact">
+                                        <i class="fas fa-envelope"></i> david.kim@email.com |
+                                        <i class="fas fa-phone"></i> (555) 234-5678 |
+                                        <i class="fas fa-map-marker-alt"></i> San Francisco, CA
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <hr>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-user"></i> Professional Summary</h3>
+                            <p>Innovative full-stack software engineer with 5+ years of experience building scalable web applications. Proficient in modern development practices, agile methodologies, and cloud technologies. Passionate about writing clean, efficient code and solving complex technical challenges.</p>
+                        </div>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-briefcase"></i> Professional Experience</h3>
+                            <div class="experience-item">
+                                <h4>Senior Software Engineer</h4>
+                                <p class="company-location">TechStart Inc., San Francisco, CA | 2022 - Present</p>
+                                <ul>
+                                    <li>Developed and maintained microservices architecture serving 1M+ users</li>
+                                    <li>Implemented CI/CD pipelines reducing deployment time by 60%</li>
+                                    <li>Mentored junior developers and conducted code reviews</li>
+                                </ul>
+                            </div>
+                            <div class="experience-item">
+                                <h4>Software Engineer</h4>
+                                <p class="company-location">WebSolutions Corp, San Francisco, CA | 2020 - 2022</p>
+                                <ul>
+                                    <li>Built responsive web applications using React and Node.js</li>
+                                    <li>Optimized database queries improving application performance by 40%</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-graduation-cap"></i> Education</h3>
+                            <p>Bachelor of Science in Computer Science<br>Stanford University, Stanford, CA | 2020</p>
+                        </div>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-tools"></i> Technical Skills</h3>
+                            <p><strong>Languages:</strong> JavaScript, Python, Java, SQL<br>
+                            <strong>Frameworks:</strong> React, Node.js, Express, Django<br>
+                            <strong>Tools:</strong> Git, Docker, AWS, MongoDB, PostgreSQL</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary" onclick="window.location.href='create-resume.html'">Create Similar Resume</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Server Resume Modal -->
+    <div class="modal fade" id="serverModal" tabindex="-1" aria-labelledby="serverModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="serverModalLabel">Server Resume Example</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="resume-template">
+                        <div class="resume-header">
+                            <div class="row">
+                                <div class="col-12">
+                                    <h1 class="resume-name">Alex Thompson</h1>
+                                    <h2 class="resume-title">Professional Server</h2>
+                                    <div class="resume-contact">
+                                        <i class="fas fa-envelope"></i> alex.thompson@email.com |
+                                        <i class="fas fa-phone"></i> (555) 345-6789 |
+                                        <i class="fas fa-map-marker-alt"></i> Chicago, IL
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <hr>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-user"></i> Professional Summary</h3>
+                            <p>Enthusiastic and customer-focused server with 4+ years of experience in fine dining establishments. Excel at providing exceptional service, managing high-volume shifts, and creating memorable dining experiences for guests.</p>
+                        </div>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-briefcase"></i> Work Experience</h3>
+                            <div class="experience-item">
+                                <h4>Fine Dining Server</h4>
+                                <p class="company-location">The Gourmet Room, Chicago, IL | 2021 - Present</p>
+                                <ul>
+                                    <li>Provide personalized service to 40+ guests per shift in upscale restaurant</li>
+                                    <li>Achieved 95% positive customer feedback and $500+ in daily tips</li>
+                                    <li>Expert knowledge of wine pairings and menu recommendations</li>
+                                </ul>
+                            </div>
+                            <div class="experience-item">
+                                <h4>Server</h4>
+                                <p class="company-location">Downtown Bistro, Chicago, IL | 2019 - 2021</p>
+                                <ul>
+                                    <li>Managed high-volume lunch and dinner services</li>
+                                    <li>Trained new servers on restaurant procedures and standards</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-graduation-cap"></i> Education</h3>
+                            <p>Associate Degree in Hospitality Management<br>City College of Chicago, Chicago, IL | 2019</p>
+                        </div>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-tools"></i> Skills</h3>
+                            <p>Customer Service, Food & Beverage Knowledge, POS Systems, Team Collaboration, Time Management, Wine Knowledge</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary" onclick="window.location.href='create-resume.html'">Create Similar Resume</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sales Resume Modal -->
+    <div class="modal fade" id="salesModal" tabindex="-1" aria-labelledby="salesModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="salesModalLabel">Sales Resume Example</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="resume-template">
+                        <div class="resume-header">
+                            <div class="row">
+                                <div class="col-12">
+                                    <h1 class="resume-name">Jennifer Martinez</h1>
+                                    <h2 class="resume-title">Senior Sales Representative</h2>
+                                    <div class="resume-contact">
+                                        <i class="fas fa-envelope"></i> jennifer.martinez@email.com |
+                                        <i class="fas fa-phone"></i> (555) 567-8901 |
+                                        <i class="fas fa-map-marker-alt"></i> Los Angeles, CA
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <hr>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-user"></i> Professional Summary</h3>
+                            <p>Dynamic sales professional with 7+ years of experience exceeding sales targets and building strong client relationships. Proven track record of driving revenue growth through strategic prospecting, negotiation, and account management.</p>
+                        </div>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-briefcase"></i> Sales Experience</h3>
+                            <div class="experience-item">
+                                <h4>Senior Sales Representative</h4>
+                                <p class="company-location">Global Tech Solutions, Los Angeles, CA | 2020 - Present</p>
+                                <ul>
+                                    <li>Consistently exceeded quarterly sales targets by 25%, generating $2M+ in annual revenue</li>
+                                    <li>Managed key accounts and developed customized solutions for enterprise clients</li>
+                                    <li>Conducted product demonstrations and negotiated complex contracts</li>
+                                </ul>
+                            </div>
+                            <div class="experience-item">
+                                <h4>Sales Associate</h4>
+                                <p class="company-location">Tech Innovations Inc., Los Angeles, CA | 2018 - 2020</p>
+                                <ul>
+                                    <li>Generated leads through cold calling and networking events</li>
+                                    <li>Achieved top performer status for 6 consecutive quarters</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-graduation-cap"></i> Education</h3>
+                            <p>Bachelor of Business Administration<br>University of Southern California, Los Angeles, CA | 2018</p>
+                        </div>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-tools"></i> Skills</h3>
+                            <p>Sales Strategy, Client Relationship Management, Negotiation, CRM Software, Lead Generation, Presentation Skills</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary" onclick="window.location.href='create-resume.html'">Create Similar Resume</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Data Analyst Resume Modal -->
+    <div class="modal fade" id="dataAnalystModal" tabindex="-1" aria-labelledby="dataAnalystModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="dataAnalystModalLabel">Data Analyst Resume Example</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="resume-template">
+                        <div class="resume-header">
+                            <div class="row">
+                                <div class="col-12">
+                                    <h1 class="resume-name">Raj Patel</h1>
+                                    <h2 class="resume-title">Data Analyst</h2>
+                                    <div class="resume-contact">
+                                        <i class="fas fa-envelope"></i> raj.patel@email.com |
+                                        <i class="fas fa-phone"></i> (555) 678-9012 |
+                                        <i class="fas fa-map-marker-alt"></i> Austin, TX
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <hr>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-user"></i> Professional Summary</h3>
+                            <p>Detail-oriented data analyst with 4+ years of experience transforming raw data into actionable business insights. Skilled in statistical analysis, data visualization, and business intelligence tools to drive data-driven decision making.</p>
+                        </div>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-briefcase"></i> Professional Experience</h3>
+                            <div class="experience-item">
+                                <h4>Data Analyst</h4>
+                                <p class="company-location">DataTech Solutions, Austin, TX | 2021 - Present</p>
+                                <ul>
+                                    <li>Analyze large datasets to identify trends and patterns, resulting in 20% cost reduction</li>
+                                    <li>Create interactive dashboards using Tableau and Power BI for executive reporting</li>
+                                    <li>Develop predictive models using Python and SQL to forecast business metrics</li>
+                                </ul>
+                            </div>
+                            <div class="experience-item">
+                                <h4>Junior Data Analyst</h4>
+                                <p class="company-location">Analytics Corp, Austin, TX | 2019 - 2021</p>
+                                <ul>
+                                    <li>Cleaned and processed data from multiple sources for analysis</li>
+                                    <li>Generated weekly reports on key performance indicators</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-graduation-cap"></i> Education</h3>
+                            <p>Master of Science in Data Analytics<br>University of Texas, Austin, TX | 2019</p>
+                            <p>Bachelor of Science in Statistics<br>Texas A&M University, College Station, TX | 2017</p>
+                        </div>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-tools"></i> Technical Skills</h3>
+                            <p><strong>Tools:</strong> SQL, Python, R, Tableau, Power BI, Excel<br>
+                            <strong>Databases:</strong> MySQL, PostgreSQL, MongoDB<br>
+                            <strong>Other:</strong> Statistical Analysis, Machine Learning, Data Visualization</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary" onclick="window.location.href='create-resume.html'">Create Similar Resume</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Project Manager Resume Modal -->
+    <div class="modal fade" id="projectManagerModal" tabindex="-1" aria-labelledby="projectManagerModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="projectManagerModalLabel">Project Manager Resume Example</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="resume-template">
+                        <div class="resume-header">
+                            <div class="row">
+                                <div class="col-12">
+                                    <h1 class="resume-name">Lisa Wong</h1>
+                                    <h2 class="resume-title">Senior Project Manager</h2>
+                                    <div class="resume-contact">
+                                        <i class="fas fa-envelope"></i> lisa.wong@email.com |
+                                        <i class="fas fa-phone"></i> (555) 789-0123 |
+                                        <i class="fas fa-map-marker-alt"></i> Seattle, WA
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <hr>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-user"></i> Professional Summary</h3>
+                            <p>Accomplished project manager with 8+ years of experience leading cross-functional teams in software development and digital transformation projects. Proven ability to deliver complex projects on time and within budget while managing stakeholder expectations.</p>
+                        </div>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-briefcase"></i> Project Management Experience</h3>
+                            <div class="experience-item">
+                                <h4>Senior Project Manager</h4>
+                                <p class="company-location">Digital Solutions Inc., Seattle, WA | 2020 - Present</p>
+                                <ul>
+                                    <li>Led $5M+ digital transformation project, delivered 2 months ahead of schedule</li>
+                                    <li>Managed cross-functional teams of 15+ members across multiple time zones</li>
+                                    <li>Implemented Agile methodologies, improving team productivity by 30%</li>
+                                </ul>
+                            </div>
+                            <div class="experience-item">
+                                <h4>Project Manager</h4>
+                                <p class="company-location">TechCorp, Seattle, WA | 2017 - 2020</p>
+                                <ul>
+                                    <li>Successfully delivered 12+ software development projects with 100% on-time delivery</li>
+                                    <li>Developed project plans, risk assessments, and communication strategies</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-graduation-cap"></i> Education & Certifications</h3>
+                            <p>Master of Business Administration<br>University of Washington, Seattle, WA | 2017</p>
+                            <ul>
+                                <li>Project Management Professional (PMP)</li>
+                                <li>Certified ScrumMaster (CSM)</li>
+                            </ul>
+                        </div>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-tools"></i> Skills</h3>
+                            <p>Project Management, Agile/Scrum, Risk Management, Stakeholder Communication, Budget Management, Team Leadership</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary" onclick="window.location.href='create-resume.html'">Create Similar Resume</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Marketing Resume Modal -->
+    <div class="modal fade" id="marketingModal" tabindex="-1" aria-labelledby="marketingModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="marketingModalLabel">Marketing Resume Example</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="resume-template">
+                        <div class="resume-header">
+                            <div class="row">
+                                <div class="col-12">
+                                    <h1 class="resume-name">Maria Garcia</h1>
+                                    <h2 class="resume-title">Digital Marketing Manager</h2>
+                                    <div class="resume-contact">
+                                        <i class="fas fa-envelope"></i> maria.garcia@email.com |
+                                        <i class="fas fa-phone"></i> (555) 890-1234 |
+                                        <i class="fas fa-map-marker-alt"></i> Denver, CO
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <hr>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-user"></i> Professional Summary</h3>
+                            <p>Strategic digital marketing professional with 6+ years of experience driving brand growth and customer acquisition. Expertise in content marketing, social media strategy, and data-driven campaign optimization across multiple channels.</p>
+                        </div>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-briefcase"></i> Marketing Experience</h3>
+                            <div class="experience-item">
+                                <h4>Digital Marketing Manager</h4>
+                                <p class="company-location">BrandTech Solutions, Denver, CO | 2021 - Present</p>
+                                <ul>
+                                    <li>Increased website traffic by 150% through SEO and content marketing strategies</li>
+                                    <li>Managed $500K+ annual marketing budget with 25% ROI improvement</li>
+                                    <li>Led social media campaigns resulting in 200% increase in engagement</li>
+                                </ul>
+                            </div>
+                            <div class="experience-item">
+                                <h4>Marketing Specialist</h4>
+                                <p class="company-location">Creative Agency, Denver, CO | 2019 - 2021</p>
+                                <ul>
+                                    <li>Executed email marketing campaigns with 35% open rates</li>
+                                    <li>Conducted market research and competitive analysis</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-graduation-cap"></i> Education</h3>
+                            <p>Bachelor of Arts in Marketing<br>University of Colorado, Boulder, CO | 2019</p>
+                        </div>
+                        <div class="resume-section">
+                            <h3 class="section-title"><i class="fas fa-tools"></i> Skills</h3>
+                            <p>Digital Marketing, SEO/SEM, Social Media Marketing, Content Strategy, Google Analytics, Email Marketing, Adobe Creative Suite</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary" onclick="window.location.href='create-resume.html'">Create Similar Resume</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Accountant Resume Modal -->
+    <div class="modal fade" id="accountantModal" tabindex="-1" aria-labelledby="accountantModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="accountantModalLabel">Accountant Resume Example</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="resume-example">
+                        <h3>James Wilson, CPA</h3>
+                        <p>Senior Accountant</p>
+                        <p>Email: james.wilson@email.com | Phone: (555) 901-2345 | Location: Phoenix, AZ</p>
+
+                        <h4>Professional Summary</h4>
+                        <p>Dedicated and detail-oriented CPA with 7+ years of experience in financial reporting, tax preparation, and audit support. Proven ability to analyze complex financial data and provide strategic recommendations to improve business performance.</p>
+
+                        <h4>Accounting Experience</h4>
+                        <h5>Senior Accountant</h5>
+                        <p>Financial Services Corp, Phoenix, AZ | 2020 - Present</p>
+                        <ul>
+                            <li>Prepare monthly, quarterly, and annual financial statements with 100% accuracy</li>
+                            <li>Manage accounts payable/receivable processes for $10M+ annual transactions</li>
+                            <li>Conduct internal audits and implement process improvements saving $50K annually</li>
+                        </ul>
+
+                        <h5>Staff Accountant</h5>
+                        <p>Accounting Solutions LLC, Phoenix, AZ | 2018 - 2020</p>
+                        <ul>
+                            <li>Prepared tax returns and financial reports for small business clients</li>
+                            <li>Reconciled bank statements and maintained general ledger</li>
+                        </ul>
+
+                        <h4>Education & Certifications</h4>
+                        <p>Bachelor of Science in Accounting<br>Arizona State University, Tempe, AZ | 2018</p>
+                        <ul>
+                            <li>CPA Certification</li>
+                        </ul>
+
+                        <h4>Skills</h4>
+                        <p>Financial Reporting, Tax Preparation, Audit Support, GAAP Compliance, QuickBooks, Excel</p>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary" onclick="window.location.href='create-resume.html'">Create Similar Resume</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/resume-examples.js"></script>
+</body>
+</html>

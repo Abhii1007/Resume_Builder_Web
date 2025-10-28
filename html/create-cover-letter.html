@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Cover Letter</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/create-cover-letter.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="https://www.thegreatapps.com/application/upload/Apps/2019/07/resume-maker-app-147.png" alt="Logo" class="navbar-logo">
+                Resume Builder
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="dashboard.html">Dashboard</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" id="accountLink">My Account</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">Login</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html"><i class="fa-solid fa-user"></i></a>
+                    </li>
+                </ul>
+            </div>
+            <button id="themeToggle" class="btn btn-outline-light ms-3">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+        <h1 class="text-center mb-4" data-aos="fade-down">Create Your Cover Letter</h1>
+
+        <!-- Progress Bar -->
+        <div class="progress mb-4" data-aos="fade-up">
+            <div class="progress-bar" id="progressBar" role="progressbar" style="width: 16.67%" aria-valuenow="16.67" aria-valuemin="0" aria-valuemax="100">Step 1 of 6</div>
+        </div>
+
+        <!-- Step Navigation -->
+        <ul class="nav nav-pills nav-justified mb-4" id="stepTabs" role="tablist" data-aos="fade-up">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="recipient-tab" data-bs-toggle="pill" data-bs-target="#recipient" type="button" role="tab">Recipient</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="position-tab" data-bs-toggle="pill" data-bs-target="#position" type="button" role="tab">Position</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="introduction-tab" data-bs-toggle="pill" data-bs-target="#introduction" type="button" role="tab">Introduction</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="body-tab" data-bs-toggle="pill" data-bs-target="#body" type="button" role="tab">Body</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="closing-tab" data-bs-toggle="pill" data-bs-target="#closing" type="button" role="tab">Closing</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="finalize-tab" data-bs-toggle="pill" data-bs-target="#finalize" type="button" role="tab">Finalize</button>
+            </li>
+        </ul>
+
+        <!-- Step Content -->
+        <div class="tab-content" id="stepContent" data-aos="fade-in">
+            <!-- Recipient Step -->
+            <div class="tab-pane fade show active" id="recipient" role="tabpanel">
+                <h3>Recipient Information</h3>
+                <form id="recipientForm">
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="recipientName" class="form-label">Recipient Name</label>
+                            <input type="text" class="form-control" id="recipientName" placeholder="e.g., John Doe" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="recipientTitle" class="form-label">Recipient Title</label>
+                            <input type="text" class="form-control" id="recipientTitle" placeholder="e.g., Hiring Manager" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="companyName" class="form-label">Company Name</label>
+                            <input type="text" class="form-control" id="companyName" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="companyAddress" class="form-label">Company Address</label>
+                            <textarea class="form-control" id="companyAddress" rows="3" placeholder="Street, City, State, ZIP"></textarea>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Position Step -->
+            <div class="tab-pane fade" id="position" role="tabpanel">
+                <h3>Position Information</h3>
+                <form id="positionForm">
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="jobTitle" class="form-label">Job Title</label>
+                            <input type="text" class="form-control" id="jobTitle" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="jobReference" class="form-label">Job Reference Number (Optional)</label>
+                            <input type="text" class="form-control" id="jobReference">
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="applicationSource" class="form-label">How did you find this position?</label>
+                            <select class="form-control" id="applicationSource">
+                                <option value="">Select...</option>
+                                <option value="company website">Company Website</option>
+                                <option value="job board">Job Board</option>
+                                <option value="referral">Referral</option>
+                                <option value="social media">Social Media</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Introduction Step -->
+            <div class="tab-pane fade" id="introduction" role="tabpanel">
+                <h3>Introduction Paragraph</h3>
+                <form id="introductionForm">
+                    <div class="mb-3">
+                        <label for="introductionText" class="form-label">Write your introduction paragraph</label>
+                        <textarea class="form-control" id="introductionText" rows="6" placeholder="Introduce yourself, mention the position, and explain how you found it..." required></textarea>
+                        <small class="form-text text-muted">Tip: Start with a strong opening that grabs attention and clearly states the purpose of your letter.</small>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Body Step -->
+            <div class="tab-pane fade" id="body" role="tabpanel">
+                <h3>Body Paragraphs</h3>
+                <form id="bodyForm">
+                    <div class="mb-3">
+                        <label for="bodyText" class="form-label">Write your body paragraphs</label>
+                        <textarea class="form-control" id="bodyText" rows="8" placeholder="Highlight your relevant experience, skills, and achievements that match the job requirements..." required></textarea>
+                        <small class="form-text text-muted">Tip: Use 1-2 paragraphs to explain why you're qualified and how you can contribute to the company.</small>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Closing Step -->
+            <div class="tab-pane fade" id="closing" role="tabpanel">
+                <h3>Closing Paragraph</h3>
+                <form id="closingForm">
+                    <div class="mb-3">
+                        <label for="closingText" class="form-label">Write your closing paragraph</label>
+                        <textarea class="form-control" id="closingText" rows="4" placeholder="Reiterate your interest, mention next steps, and provide contact information..." required></textarea>
+                        <small class="form-text text-muted">Tip: End with a call to action and express enthusiasm for an interview.</small>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Finalize Step -->
+            <div class="tab-pane fade" id="finalize" role="tabpanel">
+                <h3>Finalize Your Cover Letter</h3>
+                <div class="alert alert-success">
+                    <p>Review your information and proceed to select a template.</p>
+                </div>
+                <button type="button" class="btn btn-primary" id="proceedToTemplates">Proceed to Templates</button>
+            </div>
+        </div>
+
+        <!-- Navigation Buttons -->
+        <div class="d-flex justify-content-between mt-4">
+            <button type="button" class="btn btn-secondary" id="prevBtn" disabled>Previous</button>
+            <button type="button" class="btn btn-primary" id="nextBtn">Next</button>
+        </div>
+
+        <!-- Template Selection (Hidden initially) -->
+        <div id="templateSection" style="display: none;" data-aos="zoom-in">
+            <h2 class="text-center mt-5">Choose Your Template</h2>
+            <div class="row mb-3">
+                <div class="col-md-4">
+                    <label for="styleFilter" class="form-label">Style</label>
+                    <select class="form-select" id="styleFilter">
+                        <option value="">All</option>
+                        <option value="classic">Classic</option>
+                        <option value="modern">Modern</option>
+                        <option value="creative">Creative</option>
+                        <option value="elegant">Elegant</option>
+                        <option value="bold">Bold</option>
+                        <option value="vibrant">Vibrant</option>
+                    </select>
+                </div>
+            </div>
+            <div class="row" id="templateGrid">
+                <!-- Templates will be populated by JS -->
+            </div>
+            <div class="text-center mt-4">
+                <button type="button" class="btn btn-primary" id="generateCoverLetterBtn">Generate & Download Cover Letter</button>
+            </div>
+        </div>
+
+        <!-- Cover Letter Preview and Download (Hidden initially) -->
+        <div id="coverLetterPreview" style="display: none;" data-aos="fade-in">
+            <h2 class="text-center mt-5">Cover Letter Preview</h2>
+            <div id="coverLetterContent" class="border p-4 mb-4"></div>
+            <div class="text-center">
+                <button type="button" class="btn btn-success" id="downloadBtn">Download Cover Letter</button>
+                <button type="button" class="btn btn-secondary" id="backToDashboard">Back to Dashboard</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+    <script src="../js/app.js"></script>
+    <script src="../js/dashboard.js"></script>
+    <script src="../js/create-cover-letter.js"></script>
+</body>
+</html>

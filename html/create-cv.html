@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create CV</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/create-cv.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="dashboard.html">
+                <img src="https://www.thegreatapps.com/application/upload/Apps/2019/07/resume-maker-app-147.png" alt="Logo" class="navbar-logo">
+                Resume Builder
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="resumeExamplesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Resume Examples
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="resumeExamplesDropdown">
+                            <li><a class="dropdown-item" href="resume-examples.html">Teacher Resumes</a></li>
+                            <li><a class="dropdown-item" href="resume-examples.html">Customer Service Resumes</a></li>
+                            <li><a class="dropdown-item" href="resume-examples.html">Nursing Resumes</a></li>
+                            <li><a class="dropdown-item" href="resume-examples.html">Software Engineer Resumes</a></li>
+                            <li><a class="dropdown-item" href="resume-examples.html">Server Resumes</a></li>
+                            <li><a class="dropdown-item" href="resume-examples.html">Sales Resumes</a></li>
+                            <li><a class="dropdown-item" href="resume-examples.html">Data Analyst Resumes</a></li>
+                            <li><a class="dropdown-item" href="resume-examples.html">Project Manager Resumes</a></li>
+                            <li><a class="dropdown-item" href="resume-examples.html">Marketing Resumes</a></li>
+                            <li><a class="dropdown-item" href="resume-examples.html">Accountant Resumes</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="resume-examples.html">View All Examples</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="careerBlogDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="fa-solid fa-blog"></i> Career Blog
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="careerBlogDropdown">
+                            <li><a class="dropdown-item" href="blog1.html">Resume Examples for 2025 & Guides</a></li>
+                            <li><a class="dropdown-item" href="blog2.html">15+ Best AI Tools for Job Seekers</a></li>
+                            <li><a class="dropdown-item" href="blog3.html">Top 21 Career Influencers to Follow</a></li>
+                            <li><a class="dropdown-item" href="blog4.html">Resume Writing Tips & Tricks</a></li>
+                            <li><a class="dropdown-item" href="blog5.html">Interview Preparation Guide</a></li>
+                            <li><a class="dropdown-item" href="blog6.html">Career Transition Strategies</a></li>
+                            <li><a class="dropdown-item" href="blog7.html">Networking for Job Seekers</a></li>
+                            <li><a class="dropdown-item" href="blog8.html">New Year, New Resume | 4+ Tips for a 2025 Resume</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="career-blog.html">View All Blogs</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About Us</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="languageDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="fas fa-globe"></i> Language
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="languageDropdown">
+                            <li><a class="dropdown-item language-option" href="#" data-lang="en">English</a></li>
+                            <li><a class="dropdown-item language-option" href="#" data-lang="es">Español</a></li>
+                            <li><a class="dropdown-item language-option" href="#" data-lang="fr">Français</a></li>
+                            <li><a class="dropdown-item language-option" href="#" data-lang="de">Deutsch</a></li>
+                            <li><a class="dropdown-item language-option" href="#" data-lang="zh">中文</a></li>
+                        </ul>
+                    </li>
+
+                         <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="accountLink" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            My Account
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="accountLink">
+                            <li><a class="dropdown-item" href="#" id="loginOption">Login</a></li>
+                            <li><a class="dropdown-item" href="#" id="logoutOption">Logout</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            <button id="themeToggle" class="btn btn-outline-light ms-3">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+        <h1 class="text-center mb-4" data-aos="fade-down">Create Your CV</h1>
+
+        <!-- Progress Bar -->
+        <div class="progress mb-4" data-aos="fade-up">
+            <div class="progress-bar" id="progressBar" role="progressbar" style="width: 0%" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">Next: Personal, Summary, Experience, Education, Skills, Certifications, Languages, Projects, References, Finalize</div>
+        </div>
+
+        <!-- Step Navigation -->
+        <ul class="nav nav-pills nav-justified mb-4" id="stepTabs" role="tablist" data-aos="fade-up">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="personal-tab" data-bs-toggle="pill" data-bs-target="#personal" type="button" role="tab">Personal Details</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="summary-tab" data-bs-toggle="pill" data-bs-target="#summary" type="button" role="tab">Professional Summary</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="experience-tab" data-bs-toggle="pill" data-bs-target="#experience" type="button" role="tab">Professional Experience</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="education-tab" data-bs-toggle="pill" data-bs-target="#education" type="button" role="tab">Education</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="skills-tab" data-bs-toggle="pill" data-bs-target="#skills" type="button" role="tab">Skills</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="certifications-tab" data-bs-toggle="pill" data-bs-target="#certifications" type="button" role="tab">Certifications</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="languages-tab" data-bs-toggle="pill" data-bs-target="#languages" type="button" role="tab">Languages</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="projects-tab" data-bs-toggle="pill" data-bs-target="#projects" type="button" role="tab">Projects</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="references-tab" data-bs-toggle="pill" data-bs-target="#references" type="button" role="tab">References</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="finalize-tab" data-bs-toggle="pill" data-bs-target="#finalize" type="button" role="tab">Finalize</button>
+            </li>
+        </ul>
+
+        <!-- Step Content -->
+        <div class="tab-content" id="stepContent" data-aos="fade-in">
+            <!-- Personal Details Step -->
+            <div class="tab-pane fade show active" id="personal" role="tabpanel">
+                <h3>Personal Details</h3>
+                <form id="personalForm">
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="fullName" class="form-label">Full Name</label>
+                            <input type="text" class="form-control" id="fullName" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="phone" class="form-label">Phone</label>
+                            <input type="tel" class="form-control" id="phone" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="address" class="form-label">Address</label>
+                            <input type="text" class="form-control" id="address" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="dateOfBirth" class="form-label">Date of Birth</label>
+                            <input type="date" class="form-control" id="dateOfBirth">
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="nationality" class="form-label">Nationality</label>
+                            <input type="text" class="form-control" id="nationality">
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="photo" class="form-label">Upload Photo</label>
+                            <input type="file" class="form-control" id="photo" accept="image/*">
+                            <img id="photoPreview" src="" alt="Photo Preview" style="width: 100px; height: 100px; margin-top: 10px; display: none; border-radius: 50%;">
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="linkedin" class="form-label">LinkedIn</label>
+                            <input type="url" class="form-control" id="linkedin">
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Professional Summary Step -->
+            <div class="tab-pane fade" id="summary" role="tabpanel">
+                <h3>Professional Summary</h3>
+                <form id="summaryForm">
+                    <div class="mb-3">
+                        <label for="professionalSummary" class="form-label">Professional Summary</label>
+                        <textarea class="form-control" id="professionalSummary" rows="5" placeholder="Write a brief summary of your professional background, key skills, and career goals (2-3 sentences)" required></textarea>
+                        <div class="form-text">This summary will appear at the top of your CV to give employers a quick overview of your qualifications.</div>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Professional Experience Step -->
+            <div class="tab-pane fade" id="experience" role="tabpanel">
+                <h3>Professional Experience</h3>
+                <form id="experienceForm">
+                    <div id="experienceFields">
+                        <div class="experience-entry mb-3">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Job Title</label>
+                                    <input type="text" class="form-control" name="jobTitle" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Company</label>
+                                    <input type="text" class="form-control" name="company" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Duration</label>
+                                    <input type="text" class="form-control" name="duration" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Location</label>
+                                    <input type="text" class="form-control" name="location">
+                                </div>
+                                <div class="col-md-12 mb-3">
+                                    <label class="form-label">Description</label>
+                                    <textarea class="form-control" name="description" rows="3"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="button" class="btn btn-secondary" id="addExperience">Add Another Experience</button>
+                </form>
+            </div>
+
+            <!-- Education Step -->
+            <div class="tab-pane fade" id="education" role="tabpanel">
+                <h3>Education</h3>
+                <form id="educationForm">
+                    <div id="educationFields">
+                        <div class="education-entry mb-3">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Degree</label>
+                                    <input type="text" class="form-control" name="degree" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Institution</label>
+                                    <input type="text" class="form-control" name="institution" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Year</label>
+                                    <input type="text" class="form-control" name="year" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Grade</label>
+                                    <input type="text" class="form-control" name="grade">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="button" class="btn btn-secondary" id="addEducation">Add Another Education</button>
+                </form>
+            </div>
+
+            <!-- Skills Step -->
+            <div class="tab-pane fade" id="skills" role="tabpanel">
+                <h3>Skills</h3>
+                <form id="skillsForm">
+                    <div class="mb-3">
+                        <label for="skillsInput" class="form-label">Skills (comma separated)</label>
+                        <input type="text" class="form-control" id="skillsInput" placeholder="e.g., JavaScript, HTML, CSS" required>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Certifications Step -->
+            <div class="tab-pane fade" id="certifications" role="tabpanel">
+                <h3>Certifications</h3>
+                <form id="certificationsForm">
+                    <div id="certificationsFields">
+                        <div class="certification-entry mb-3">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Certification Name</label>
+                                    <input type="text" class="form-control" name="certificationName" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Issuing Organization</label>
+                                    <input type="text" class="form-control" name="issuingOrg" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Issue Date</label>
+                                    <input type="date" class="form-control" name="issueDate" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Expiry Date (if applicable)</label>
+                                    <input type="date" class="form-control" name="expiryDate">
+                                </div>
+                                <div class="col-md-12 mb-3">
+                                    <label class="form-label">Description</label>
+                                    <textarea class="form-control" name="certDescription" rows="2" placeholder="Brief description of the certification"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="button" class="btn btn-secondary" id="addCertification">Add Another Certification</button>
+                </form>
+            </div>
+
+            <!-- Languages Step -->
+            <div class="tab-pane fade" id="languages" role="tabpanel">
+                <h3>Languages</h3>
+                <form id="languagesForm">
+                    <div id="languagesFields">
+                        <div class="language-entry mb-3">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Language</label>
+                                    <input type="text" class="form-control" name="language" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Proficiency Level</label>
+                                    <select class="form-control" name="proficiency" required>
+                                        <option value="">Select Level</option>
+                                        <option value="Native">Native</option>
+                                        <option value="Fluent">Fluent</option>
+                                        <option value="Advanced">Advanced</option>
+                                        <option value="Intermediate">Intermediate</option>
+                                        <option value="Basic">Basic</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="button" class="btn btn-secondary" id="addLanguage">Add Another Language</button>
+                </form>
+            </div>
+
+            <!-- Projects Step -->
+            <div class="tab-pane fade" id="projects" role="tabpanel">
+                <h3>Projects</h3>
+                <form id="projectsForm">
+                    <div id="projectsFields">
+                        <div class="project-entry mb-3">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Project Name</label>
+                                    <input type="text" class="form-control" name="projectName" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Technologies Used</label>
+                                    <input type="text" class="form-control" name="technologies" placeholder="e.g., HTML, CSS, JavaScript">
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Duration</label>
+                                    <input type="text" class="form-control" name="projectDuration" placeholder="e.g., 3 months">
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Project URL (optional)</label>
+                                    <input type="url" class="form-control" name="projectUrl">
+                                </div>
+                                <div class="col-md-12 mb-3">
+                                    <label class="form-label">Description</label>
+                                    <textarea class="form-control" name="projectDescription" rows="3" placeholder="Describe your role and achievements in this project" required></textarea>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="button" class="btn btn-secondary" id="addProject">Add Another Project</button>
+                </form>
+            </div>
+
+            <!-- References Step -->
+            <div class="tab-pane fade" id="references" role="tabpanel">
+                <h3>References</h3>
+                <form id="referencesForm">
+                    <div id="referencesFields">
+                        <div class="reference-entry mb-3">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Reference Name</label>
+                                    <input type="text" class="form-control" name="name" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Position</label>
+                                    <input type="text" class="form-control" name="position" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Company</label>
+                                    <input type="text" class="form-control" name="company" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Contact</label>
+                                    <input type="text" class="form-control" name="contact" placeholder="Email or Phone">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="button" class="btn btn-secondary" id="addReference">Add Another Reference</button>
+                </form>
+            </div>
+
+            <!-- Finalize Step -->
+            <div class="tab-pane fade" id="finalize" role="tabpanel">
+                <h3>Finalize Your CV</h3>
+                <div class="alert alert-success">
+                    <p>Review your information and proceed to select a template.</p>
+                </div>
+                <button type="button" class="btn btn-primary" id="proceedToTemplates">Proceed to Templates</button>
+            </div>
+        </div>
+
+        <!-- Navigation Buttons -->
+        <div class="d-flex justify-content-between mt-4">
+            <button type="button" class="btn btn-secondary" id="prevBtn" disabled>Previous</button>
+            <button type="button" class="btn btn-primary" id="nextBtn">Next</button>
+        </div>
+
+        <!-- Template Selection (Hidden initially) -->
+        <div id="templateSection" style="display: none;" data-aos="zoom-in">
+            <h2 class="text-center mt-5">Choose Your Template</h2>
+            <div class="row mb-3">
+                <div class="col-md-4">
+                    <label for="styleFilter" class="form-label">Style</label>
+                    <select class="form-select" id="styleFilter">
+                        <option value="">All</option>
+                        <option value="classic">Classic</option>
+                        <option value="modern">Modern</option>
+                        <option value="creative">Creative</option>
+                        <option value="elegant">Elegant</option>
+                        <option value="bold">Bold</option>
+                        <option value="vibrant">Vibrant</option>
+                    </select>
+                </div>
+            </div>
+            <div class="row" id="templateGrid">
+                <!-- Templates will be populated by JS -->
+            </div>
+            <div class="text-center mt-4">
+                <button type="button" class="btn btn-primary" id="generateCvBtn">Generate & Download CV</button>
+            </div>
+        </div>
+
+        <!-- CV Preview and Download (Hidden initially) -->
+        <div id="cvPreview" style="display: none;" data-aos="fade-in">
+            <h2 class="text-center mt-5">CV Preview</h2>
+            <div id="cvContent" class="border p-4 mb-4"></div>
+            <div class="text-center">
+                <button type="button" class="btn btn-success" id="downloadBtn">Download CV</button>
+                <button type="button" class="btn btn-secondary" id="backToDashboard">Back to Dashboard</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+    <script src="../js/app.js"></script>
+    <script src="../js/dashboard.js"></script>
+    <script src="../js/create-cv.js"></script>
+</body>
+</html>

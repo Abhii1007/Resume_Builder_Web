@@ -1,0 +1,299 @@
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+}
+
+.navbar {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    box-shadow: 0 4px 20px rgba(0,0,0,.15);
+    backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+#atsForm .card {
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.15);
+    background: white;
+    transition: all 0.3s ease;
+}
+
+#atsForm .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 35px rgba(0,0,0,.2);
+}
+
+#atsForm .form-label {
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+#atsForm .form-control {
+    border-radius: 10px;
+    border: 2px solid #e9ecef;
+    padding: 12px 15px;
+    transition: border-color 0.3s ease;
+}
+
+#atsForm .form-control:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+#calculateBtn {
+    background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+    border: none;
+    border-radius: 30px;
+    padding: 15px 40px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(40, 167, 69, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+#calculateBtn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,.2), transparent);
+    transition: left 0.5s;
+}
+
+#calculateBtn:hover::before {
+    left: 100%;
+}
+
+#calculateBtn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(40, 167, 69, 0.4);
+}
+
+#scoreResult .card {
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.15);
+    background: white;
+    overflow: hidden;
+}
+
+#scoreResult .card-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+#scoreValue {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+#scoreBreakdown {
+    font-size: 1.1rem;
+    color: #495057;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+canvas {
+    max-height: 300px;
+    width: 100% !important;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,.1);
+    background: white;
+}
+
+#backBtn {
+    background: linear-gradient(135deg, #6c757d 0%, #495057 100%);
+    border: none;
+    border-radius: 30px;
+    padding: 12px 30px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(108, 117, 125, 0.3);
+}
+
+#backBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(108, 117, 125, 0.4);
+}
+
+h2 {
+    color: #2c3e50;
+    font-weight: 700;
+    margin-bottom: 20px;
+    font-size: 2.5rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.lead {
+    color: #6c757d;
+    font-size: 1.2rem;
+}
+
+footer {
+    background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+    margin-top: 80px;
+    box-shadow: 0 -4px 20px rgba(0,0,0,.2);
+}
+
+footer p {
+    margin: 0;
+    font-weight: 300;
+    color: white;
+}
+
+/* Navbar Logo */
+.navbar-logo {
+    height: 30px;
+    width: auto;
+    margin-right: 10px;
+    border-radius: 50%;
+}
+
+/* Dark Mode Styles */
+.dark-mode {
+    background: #121212;
+    color: #e0e0e0;
+}
+
+.dark-mode .navbar {
+    background: linear-gradient(135deg, #1e3a8a 0%, #2d3748 100%) !important;
+}
+
+.dark-mode .navbar-brand,
+.dark-mode .nav-link {
+    color: #fff !important;
+}
+
+.dark-mode #atsForm .card,
+.dark-mode #scoreResult .card {
+    background: #1a1a1a;
+    color: #e0e0e0;
+    border: 1px solid #333;
+}
+
+.dark-mode #atsForm .form-label,
+.dark-mode #scoreBreakdown {
+    color: #e0e0e0;
+}
+
+.dark-mode #atsForm .form-control {
+    background: #333;
+    border-color: #555;
+    color: #e0e0e0;
+}
+
+.dark-mode #atsForm .form-control:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+.dark-mode .card-header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #2d3748 100%);
+    color: #e0e0e0;
+}
+
+.dark-mode h2 {
+    -webkit-text-fill-color: #fff;
+    background: none;
+}
+
+.dark-mode .lead {
+    color: #ccc !important;
+}
+
+.dark-mode canvas {
+    background: #1a1a1a;
+}
+
+.dark-mode footer {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2c2c2c 100%);
+    color: #e0e0e0;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+body {
+    animation: fadeIn 1s ease-out;
+}
+
+#atsForm .card, #scoreResult .card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#atsForm .card:hover, #scoreResult .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 35px rgba(0,0,0,.2);
+}
+
+#calculateBtn, #backBtn {
+    transition: all 0.3s ease;
+}
+
+/* Enhanced Dark Mode Text Visibility */
+.dark-mode h1, .dark-mode h2, .dark-mode h3, .dark-mode h4, .dark-mode label {
+    color: #ffffff;
+}
+
+.dark-mode .form-control {
+    background-color: #333;
+    color: #fff;
+    border-color: #555;
+}
+
+.dark-mode .form-control::placeholder {
+    color: #ccc;
+}
+
+.dark-mode #scoreBreakdown {
+    color: #ffffff;
+}
+
+.dark-mode .lead {
+    color: #ffffff !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    h2 {
+        font-size: 2rem;
+    }
+
+    #calculateBtn {
+        padding: 12px 30px;
+        font-size: 1rem;
+    }
+
+    canvas {
+        max-height: 250px;
+    }
+
+    #scoreValue {
+        font-size: 2rem;
+    }
+}
