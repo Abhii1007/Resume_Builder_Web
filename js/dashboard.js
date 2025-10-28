@@ -1,7 +1,7 @@
 $(document).ready(function() {
     // Check if user is logged in
     if (!localStorage.getItem('loggedIn') || localStorage.getItem('loggedIn') !== 'true') {
-        window.location.href = 'login.html';
+        window.location.href = 'index.html';
         return;
     }
 
